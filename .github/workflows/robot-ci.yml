@@ -1,0 +1,43 @@
+name: Robot Framework Automation Suite
+
+# 1. Trigger the workflow on every code push to the main branch
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  run-tests:
+    runs-on: ubuntu-latest # Uses a clean Linux virtual machine
+
+    steps:
+    # Step 2: Download your repository code onto the virtual machine
+    - name: Checkout Code
+      uses: actions/checkout@v4
+
+    # Step 3: Setup the Python environment
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-node-version: '3.11'
+
+    # Step 4: Install your exact dependencies from requirements.txt
+    - name: Install Dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    # Step 5: Execute your Robot Framework test suites
+    # Note: We add '--variable BROWSER:headlesschrome' so tests run without a physical screen
+    - name: Run Robot Framework Tests
+      run: |
+        robot --outputdir results --variable BROWSER:headlesschrome tests/
+
+    # Step 6: Save the HTML logs and reports so you can download and view them if a test fails
+    - name: Upload Test Results
+      if: always() # Ensures reports upload even if tests fail
+      uses: actions/upload-artifact@v4
+      with:
+        name: robot-framework-results
+        path: results/
