@@ -1,56 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.12.4 on win32)" generated="2026-08-17T21:42:13.133855" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.2 (Python 3.12.4 on win32)" generated="2026-08-18T22:22:52.074923" rpa="false" schemaversion="5">
 <suite id="s1" name="Api Practice" source="C:\Users\srava\ProjectsQA\robot_automation\tests\api_practice.robot">
 <test id="s1-t1" name="Verify Fetching User Profile Data via API" line="10">
 <kw name="Create Base Session">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-08-17T21:42:13.574356" level="INFO">Creating Session using : alias=reqres_session, url=https://reqres.in, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-08-18T22:22:52.514956" level="INFO">Creating Session using : alias=reqres_session, url=https://reqres.in, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>reqres_session</arg>
 <arg>${BASE_URL}</arg>
 <arg>disable_warnings=1</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-08-17T21:42:13.573354" elapsed="0.001002"/>
+<status status="PASS" start="2026-08-18T22:22:52.514956" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-08-17T21:42:13.572316" elapsed="0.002040"/>
+<status status="PASS" start="2026-08-18T22:22:52.513878" elapsed="0.002089"/>
 </kw>
 <kw name="Send Get Request For User Two">
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-08-17T21:42:13.865598" level="INFO">GET Request : url=https://reqres.in/api/users/2 
+<msg time="2026-08-18T22:22:52.914103" level="INFO">GET Request : url=https://reqres.in/api/users/2 
  path_url=/api/users/2 
  headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-08-17T21:42:13.865598" level="INFO">GET Response : url=https://reqres.in/api/users/2 
+<msg time="2026-08-18T22:22:52.915103" level="INFO">GET Response : url=https://reqres.in/api/users/2 
  status=401, reason=Unauthorized 
- headers={'Date': 'Tue, 18 Aug 2026 01:42:13 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '843', 'Connection': 'keep-alive', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store', 'Cross-Origin-Opener-Policy': 'same-origin', 'Cross-Origin-Resource-Policy': 'same-origin', 'Etag': 'W/"34b-ktCrb7cpZ6PqSO/9y+g1JrA9Ml0"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Origin-Agent-Cluster': '?1', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=n7vWmP1CEUC6DgdBD0e49FM4%2Bz1uV02%2FCfpbk9N2U1Q%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1787017333"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=n7vWmP1CEUC6DgdBD0e49FM4%2Bz1uV02%2FCfpbk9N2U1Q%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1787017333"', 'Server': 'cloudflare', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Dns-Prefetch-Control': 'off', 'X-Download-Options': 'noopen', 'X-Frame-Options': 'DENY', 'X-Permitted-Cross-Domain-Policies': 'none', 'X-Powered-By': 'ReqRes.in - Deploy backends in 30 seconds', 'X-Reqres-Docs': 'https://reqres.in', 'X-Reqres-Help': 'missing_api_key', 'X-Reqres-Message': 'This API is powered by ReqRes. Deploy your own backend in 30 seconds!', 'X-Reqres-Templates': 'https://app.reqres.in/templates', 'X-Reqres-Tip': 'Build with your own data, not fixtures - app.reqres.in/dashboard', 'X-Reqres-Upgrade': 'https://app.reqres.in/upgrade', 'X-Request-Id': '905fe797-3911-f200-4c69-2adf552d7afd', 'X-Robots-Tag': 'noindex, nofollow', 'X-Xss-Protection': '0', 'cf-cache-status': 'BYPASS', 'CF-RAY': 'a2cd387f8fd7f80e-YYZ'} 
+ headers={'Date': 'Wed, 19 Aug 2026 02:22:52 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '843', 'Connection': 'keep-alive', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store', 'Cross-Origin-Opener-Policy': 'same-origin', 'Cross-Origin-Resource-Policy': 'same-origin', 'Etag': 'W/"34b-ktCrb7cpZ6PqSO/9y+g1JrA9Ml0"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Origin-Agent-Cluster': '?1', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=4cOYNap7Se5X3AN7pxch9Ip6qYaAdnu0ItSjD%2F0bRXU%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1787106172"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=4cOYNap7Se5X3AN7pxch9Ip6qYaAdnu0ItSjD%2F0bRXU%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1787106172"', 'Server': 'cloudflare', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Dns-Prefetch-Control': 'off', 'X-Download-Options': 'noopen', 'X-Frame-Options': 'DENY', 'X-Permitted-Cross-Domain-Policies': 'none', 'X-Powered-By': 'ReqRes.in - Deploy backends in 30 seconds', 'X-Reqres-Docs': 'https://reqres.in', 'X-Reqres-Help': 'missing_api_key', 'X-Reqres-Message': 'This API is powered by ReqRes. Deploy your own backend in 30 seconds!', 'X-Reqres-Templates': 'https://app.reqres.in/templates', 'X-Reqres-Tip': 'Build with your own data, not fixtures - app.reqres.in/dashboard', 'X-Reqres-Upgrade': 'https://app.reqres.in/upgrade', 'X-Request-Id': 'b7386475-7e79-54b1-2e9c-99aa45bfb19b', 'X-Robots-Tag': 'noindex, nofollow', 'X-Xss-Protection': '0', 'cf-cache-status': 'BYPASS', 'CF-RAY': 'a2d5b16bc806a06e-YYZ'} 
  body={"error":"missing_api_key","message":"The x-api-key header is required for this endpoint.","hint":"Create a free key at app.reqres.in and send it as x-api-key.","next_steps":["Go to app.reqres.in/api-keys to get your key","Add header: x-api-key: &lt;your_key&gt;","For app user endpoints, use Authorization: Bearer &lt;session_token&gt; instead"],"docs_url":"https://app.reqres.in/docs#authentication","example_curl":"curl -H \"x-api-key: YOUR_API_KEY\" https://api.reqres.in/api/collections","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_a","message":"API key invalid or revoked. Create a new key in API Keys.","cta":{"label":"Get a key","url":"https://app.reqres.in/api-keys"},"context":"invalid_key"}} 
  </msg>
-<msg time="2026-08-17T21:42:13.865598" level="FAIL">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</msg>
+<msg time="2026-08-18T22:22:52.915103" level="FAIL">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</msg>
 <var>${response}</var>
 <arg>reqres_session</arg>
 <arg>/api/users/2</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="FAIL" start="2026-08-17T21:42:13.575353" elapsed="0.293237">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
+<status status="FAIL" start="2026-08-18T22:22:52.515967" elapsed="0.477409">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
 </kw>
 <kw name="Set Suite Variable" owner="BuiltIn">
 <arg>${RESPONSE_OBJECT}</arg>
 <arg>${response}</arg>
 <doc>Makes a variable available everywhere within the scope of the current suite.</doc>
-<status status="NOT RUN" start="2026-08-17T21:42:13.868590" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-08-18T22:22:52.993376" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-08-17T21:42:13.574356" elapsed="0.294234">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
+<status status="FAIL" start="2026-08-18T22:22:52.515967" elapsed="0.478413">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
 </kw>
 <kw name="Assert HTTP Success Status Code">
-<status status="NOT RUN" start="2026-08-17T21:42:13.868590" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-08-18T22:22:52.994380" elapsed="0.000000"/>
 </kw>
 <kw name="Assert Specific User Data Fields">
-<status status="NOT RUN" start="2026-08-17T21:42:13.869582" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-08-18T22:22:52.994380" elapsed="0.000000"/>
 </kw>
 <doc>Sends a GET request to retrieve user ID 2 and validates the response.</doc>
-<status status="FAIL" start="2026-08-17T21:42:13.570872" elapsed="0.298710">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
+<status status="FAIL" start="2026-08-18T22:22:52.512794" elapsed="0.481586">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
 </test>
 <doc>A practical backend API test suite using RequestsLibrary.</doc>
-<status status="FAIL" start="2026-08-17T21:42:13.137912" elapsed="0.731670"/>
+<status status="FAIL" start="2026-08-18T22:22:52.078386" elapsed="0.916986"/>
 </suite>
 <statistics>
 <total>
